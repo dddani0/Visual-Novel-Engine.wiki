@@ -14,5 +14,6 @@ First it was polish shovelware games, then later in my teenage life, I discovere
 You can also read my thesis in the original language
 * [HU] Szakdolgozat
 
-🛠️ Repository
+🛠️ Repository:
+
 The Game Engine is open source. Hurray!
