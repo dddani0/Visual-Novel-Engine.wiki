@@ -13,6 +13,3 @@ First it was polish shovelware games, then later in my teenage life, I discovere
 📚 Read the Thesis:
 You can also read my thesis in the original language
 * [HU] Szakdolgozat
-
-🗺️ Wiki Pages:
-* pages here
