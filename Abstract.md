@@ -10,4 +10,5 @@ The program is structured into three core layers:
 * The Editor -- A visual tool for creating games.
 * The Game -- An enviroment that plays the user created game.
 * The Engine -- Foundational layer that manages communication and data flow between the Editor and The Game layers.
+
 In essence, the Engine acts as a mediator, facilitating the exchange of data so that what is built in the Editor can be seamlessly played in the Game.
