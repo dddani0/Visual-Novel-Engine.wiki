@@ -2,7 +2,7 @@
 ### Visual Novel Engine
 [ Thesis Build • Final Version ]
 
-A Computer Science diploma project.
+An open source game engine, for my Computer Science diploma.
 
 📘 The idea:
 * The motivation came from my love and dedication to video games. Since my childhood, the world of video games really captured my attention. 
@@ -13,3 +13,6 @@ First it was polish shovelware games, then later in my teenage life, I discovere
 📚 Read the Thesis:
 You can also read my thesis in the original language
 * [HU] Szakdolgozat
+
+🛠️ Repository
+The Game Engine is open source. Hurray!
