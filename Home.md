@@ -1,3 +1,18 @@
-# Welcome to the Visual-Novel-Engine wiki!
+***
+### Visual Novel Engine
+[ Thesis Build • Final Version ]
 
-The Visual Novel Engine is my thesis for my computer science diploma. The development of which was a difficult task.
+A Computer Science diploma project.
+
+📘 The idea:
+* The motivation came from my love and dedication to video games. Since my childhood, the world of video games really captured my attention. 
+First it was polish shovelware games, then later in my teenage life, I discovered other genre of games, such as Visual Novels.
+* To summarize my studies and my knowledge, I chose the hardest project to make in less then a year: A whole video game engine.
+* In the end, I think I completed a pretty whole project, with a few loose ends.
+
+📚 Read the Thesis:
+You can also read my thesis in the original language
+* [HU] Szakdolgozat
+
+🗺️ Wiki Pages:
+* pages here
