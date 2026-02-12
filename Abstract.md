@@ -1,6 +1,6 @@
 A Visual novel is a form of interactive fiction that, as the name suggests, offers narrative depth comparable to a novel. The narrative of a visual novel is either linear or nonlinear, and much like a "Choose Your Own Adventure" book, the player’s choices shape the outcome of the game. 
 
-I want to design a game engine that allows users to create their own visual novel games exactly as they envision, and then play them—all within the same environment.
+I want to design a game engine that allows users to create their own visual novel games exactly as they envision, and then play them - all within the same environment.
 
 The engine features a graphical user interface (GUI) editor that enables users to build a complete game without writing a single line of code
 
