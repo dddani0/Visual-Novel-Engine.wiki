@@ -1,6 +1,6 @@
 > [Home page](https://github.com/dddani0/Visual-Novel-Engine/wiki)
 
-> [Abstract](https://github.com/dddani0/Visual-Novel-Engine/abstract)
+> [Abstract](https://github.com/dddani0/Visual-Novel-Engine/Abstract)
 
 > [Introduction](https://github.com/dddani0/Visual-Novel-Engine/introduction)
 
