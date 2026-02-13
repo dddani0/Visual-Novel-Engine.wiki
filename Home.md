@@ -1,6 +1,6 @@
 ***
 ### Visual Novel Engine
-[ Thesis Build • Final Version ]
+[ Thesis Build ]
 
 An open source game engine, for my Computer Science diploma.
 
