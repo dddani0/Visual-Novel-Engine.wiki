@@ -41,3 +41,29 @@ All commands inherit from the ICommand interface.
 
 ### Engine
 The Engine class is the bridge between the Game and Editor layer. It mediates data between them.
+#### Attributes
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| Game | Game object. | Game |
+| State | The current state of the Engine object. | EngineState |
+| Title | The window's title. | String |
+| Width | The window's width. | Integer |
+| Height | The window's height. | Integer |
+| Exit | Exit condition of the program. | Boolean |
+| ImportProject | Button object for importing an existing project. | Button |
+| NewProject | Button object for creating a new project. | Button |
+| ImportBuild | Button object for importing a game build. | Button |
+| OpenRepository | Button object for opening the GitHub page. | Button |
+| Window | Info window used by the Engine object. If not null, the window is rendered. | Window |
+
+#### Functions
+| Method | Description | Type |
+|--------|-------------|------|
+| Engine() | Parameterless constructor. | Engine |
+| Process() | Function that runs the main loop of the program. Runs until the Exit condition becomes false. | void |
+| ChangeState() | Function used to change the engine's state. | void |
+| ChangeTitle() | Function used to change the window's title. | void |
+| CreateEditor() | Return method that creates an Editor object. Parameterized method: project file path, project file title. | Editor |
+| CreateEditor() | Return method that loads an existing Editor object. Parameterized method: project file path. | Editor |
+| CreateGame() | Return method that loads an existing Game object. Parameterized method: game file path. | Game |
