@@ -322,3 +322,261 @@ Group is only a concept, not available in the Editor.
 ***
 
 ### ID Generator
+Class that generates a unique integer value for objects. The largest value is 2^31.
+| Member | Description | Type |
+|--------|-------------|------|
+| ID | Identifier. | int |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| IDGenerator() | Parameterized constructor: The starting index number. | IDGenerator |
+| GenerateID() | Method for creating a new identifier. | int |
+
+***
+
+### Inspector Window
+Class to modify Editor and IAction objects in a window.
+When closing the window, it saves the modified objects.
+
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| XPosition | Inspector Window's position on the X axis. | int |
+| YPosition | Inspector Window's position on the Y axis. | int |
+| Width | Inspector Window's width. | int |
+| Height | Inspector Window's height. | int |
+| BorderWidth | Inspector Window's border thickness. | int |
+| EnabledRowComponentCount | Number of objects allowed per row in the Inspector Window. | int |
+| Color | Inspector Window's color. | Color |
+| BorderColor | Inspector Window's border color. | Color |
+| Active | Variable indicating the Inspector Window's activity. | bool |
+| ActiveComponent | Object associated with the Inspector Window object. Can be null. | Component |
+| ActiveAction | Action assigned to the Inspector Window object. Can be null. | IAction |
+| CloseButton | Close Button object assigned to the Inspector Window object. | Button |
+| DeleteButton | Button object associated with the Inspector Window object for deleting a component or event. Can be null. | Button |
+| ComponentList | List of Component objects assigned to the Inspector Window object. | List<IComponent> |
+| Scrollbar | Scrollbar object associated with the Inspector Window object. | Scrollbar |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| InspectorWindow() | Parameterized constructor: Editor object, Inspector Window X position, Inspector Window Y position, number of objects allowed per horizontal row. | InspectorWindow |
+| SetActiveComponent() | Attaches an object to the Inspector Window object. Parameterized function: The object to be assigned to the Inspector Window object. | void |
+| SetActiveComponent() | Attaches an Action object to the Inspector Window object. Parameterized function: The object to be assigned to the Inspector Window object. | void |
+| DropActiveComponent() | Function for deleting the active object. | void |
+| UpdateComponentPosition() | Function for arranging the elements of the Component object list assigned to the Inspector Window object. Parameterized function: number of objects allowed per row. | void |
+| Show() | Function for displaying the Inspector Window. | void |
+
+***
+
+### Label
+Object for displaying string data. Commonly used in Component and Inspector Window objects.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Label's position on the X axis. | int |
+| YPosition | Label's position on the Y axis. | int |
+| Text | Label's text content. | string |
+| Width | Label's width. | int |
+| Height | Label's height. | int |
+| Active | Variable indicating the Label's activity. | bool |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Label() | Parameterized constructor: Label X position, Label Y position, Label text. | Label |
+| Render() | Function for displaying the Label. | void |
+| Update() | Function that updates the Label. | void |
+
+***
+
+### Mini Window
+A small window, which can be displayed in the Editor. Like other IWindow type of objects, it can be opened with objects paired to it.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Mini Window's position on the X axis. | int |
+| YPosition | Mini Window's position on the Y axis. | int |
+| Width | Mini Window's width. | int |
+| Height | Mini Window's height. | int |
+| BorderWidth | Mini Window's border thickness. | int |
+| Color | Mini Window's color. | Color |
+| BorderColor | Mini Window's border color. | Color |
+| IsHover | Variable indicating the Mini Window's hover state. | bool |
+| HasVariableComponent | Variable indicating the Mini Window object's association with a Variable object. | bool |
+| HasSceneComponent | Variable indicating the Mini Window object's association with a Scene object. | bool |
+| VariableComponentList | List of components related to Variable objects assigned to the Mini Window object. Can be null. | List<IComponent> |
+| ButtonComponentList | List of buttons belonging to the Mini Window object. | List<Button> |
+| ComponentList | List of Component objects assigned to the Mini Window object. Can be null. | List<IComponent> |
+| Scrollbar | Scrollbar object associated with the Mini Window object. | Scrollbar |
+| CloseButton | Close Button component assigned to the Mini Window object. Can be null. | Button |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| MiniWindow() | Parameterized constructor: Editor object, Close Button object to be assigned to the Mini Window object, variable evaluating the connection with Variable objects for the Mini Window object, variable indicating association with a Scene object for the Mini Window object, Mini Window X position, Mini Window Y position, Mini Window width, Mini Window height, Mini Window border width, Mini Window color, Mini Window border color, Mini Window type, array object of Button objects belonging to the Mini Window object. | MiniWindow |
+| MiniWindow() | Parameterized constructor: Editor object, Close Button object to be assigned to the Mini Window object, variable indicating association with a Scene object for the Mini Window object, Mini Window X position, Mini Window Y position, Mini Window width, Mini Window height, Mini Window border width, Mini Window color, Mini Window border color, Mini Window type, Component objects belonging to the Mini Window object. | MiniWindow |
+| FetchActiveSceneAttributes() | Function for retrieving data related to the active Scene object. | void |
+| FetchVariables() | Function for loading Variable objects. | void |
+| UpdateComponentPosition() | Function for updating the position of objects bound to the Mini Window object. | void |
+| Show() | Function for displaying the Mini Window. | void |
+
+***
+
+### Editor type of Scene
+A Scene object is a bundle of Components in a context. In project there can be multiple or single instance of scene. Only one scene can be active at a time.
+Editor type of Scene differs from Game type of scene.
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| ID | Scene's unique identifier. | int |
+| Name | Scene's name. | string |
+| IsActive | Variable indicating the Scene's interactivity. | bool |
+| Timeline | Timeline object bound to the Scene object. | Timeline |
+| ComponentList | List of Component objects in the Scene object. | List<IDynamicComponent> |
+| ComponentGroupList | List of Group objects in the Scene object. | List<Group> |
+| InspectorWindow | Inspector Window bound to the Scene object. Can be null. | InspectorWindow |
+| BackgroundOption | The Scene's background type. | BackgroundOption |
+| BackgroundColor | The Scene's background color. Can be null. | Color |
+| BackgroundImage | The texture of the image set as the Scene's background. Can be null. | Texture2D |
+| BackgroundGradientColor | Array of color gradients set for the Scene's background. | Color[] |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Scene() | Parameterized constructor: Editor object, Scene object name, list of Component objects belonging to the Scene object, array of Group objects belonging to the Scene object. | Scene |
+| Update() | Function that updates the Scene object. | void |
+| Show() | Function that displays the Scene object. | void |
+
+***
+
+### Scrollbar
+Scrollbar is a navigational object. With it's paired directional button, it can navigate objects in vertical or horizontal sense.
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| Type | Scrollbar type. | ScrollbarType |
+| XPosition | Scrollbar's position on the X axis. | int |
+| YPosition | Scrollbar's position on the Y axis. | int |
+| Width | Scrollbar's width. | int |
+| Height | Scrollbar's height. | int |
+| BorderWidth | Scrollbar's border thickness. | int |
+| IsStatic | Variable indicating the Scrollbar's static state. | bool |
+| Color | Scrollbar's color. | Color |
+| BorderColor | Scrollbar's border color. | Color |
+| ScrollColor | Scrollbar's scroll color. | Color |
+| ScrollHoverColor | Scrollbar's hover color. | Color |
+| ScrollBorderColor | Scrollbar's scroll border color. | Color |
+| Components | List of Component objects assigned to the Scrollbar object. | List<IComponent> |
+| NextButton | Scrollbar's positive direction Button object. | Button |
+| PreviousButton | Scrollbar's negative direction Button object. | Button |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Scrollbar() | Parameterized constructor: Editor object, Scrollbar X position, Scrollbar Y position, Scrollbar height, Scrollbar width, Scrollbar type, variable indicating Scrollbar static state, objects to be bound to the Scrollbar object. | void |
+| Render() | Function that displays the Scrollbar object. | void |
+| Update() | Scrollbar update function. | void |
+| ScrollForward() | Function that moves objects assigned to the Scrollbar object in a positive direction. | void |
+| ScrollBackwards() | Function that moves objects assigned to the Scrollbar object in a negative direction. | void |
+| AddComponent() | Parameterized function: Component object to append to the Scrollbar object. | void |
+| AddComponent() | Function to insert an object into the Scrollbar object's list based on a given index. Parameterized function: Component object to insert into the Scrollbar object, insertion index value. | void |
+| AddComponents() | Function for adding multiple objects to the Scrollbar object at once. Parameterized function: Objects to be added to the Scrollbar. | void |
+| DropComponents() | Function used to remove objects associated with the Scrollbar object. | void |
+
+***
+
+### Engine type of Text Field
+A simple input field, which string data can be associated with. There's no button object paired to it.
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| XPosition | Text Field's position on the X axis. | int |
+| YPosition | Text Field's position on the Y axis. | int |
+| Width | Text Field's width. | int |
+| Height | Text Field's height. | int |
+| BorderWidth | Text Field's border thickness. | int |
+| Text | Text Field's text. Can be null. | string |
+| Editing | Variable indicating the Text Field object's waiting state for data input. | bool |
+| IsHover | Variable indicating the Text Field object's hover state. | bool |
+| IsStatic | Variable indicating the Text Field's static state. | bool |
+| Font | Typography bound to the Text Field object. | Font |
+| Color | Text Field's color. | Color |
+| BorderColor | Text Field's border color. | Color |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| TextField() | Parameterized constructor: Editor object, Text Field X position, Text Field Y position, Text Field width, Text Field height, typography to be assigned to the Text Field object, variable indicating Text Field static state. | void |
+| Render() | Function that displays the Text Field object. | void |
+| Update() | Function that updates the Text Field object. | void |
+
+***
+
+### Editor type of Timeline
+Timeline is a collection of IAction objects, which it displays and provides the means to create, edit and delete them.
+Editor type of Timeline and Game type of timeline differs.
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| XPosition | Timeline's position on the X axis. | int |
+| YPosition | Timeline's position on the Y axis. | int |
+| Width | Timeline's width. | int |
+| Height | Timeline's height. | int |
+| BorderWidth | Timeline's border thickness. | int |
+| Actions | List of IAction objects belonging to the Timeline object. | List<IAction> |
+| ComponentActions | List of IAction objects assigned to other objects belonging to the Timeline object. | List<IAction> |
+| TimelineIndependentActions | List of ISettingsAction objects assigned to the Timeline object. | List<ISettingsEvent> |
+| ActionButtons | List of Button objects created from the list of IAction objects belonging to the Timeline object. | List<Button> |
+| TimedependentActionButtons | List of objects created from ISettingsAction objects. | List<Button> |
+| AddGeneralAction | Button object that creates an IAction object assigned to the Timeline object. | Button |
+| RemoveActionsButton | Button object for deleting IAction objects assigned to the Timeline object. | Button |
+| Scrollbar | Scrollbar object bound to the Timeline object. | Scrollbar |
+| TimelinedependentScrollbar | Scrollbar object bound to the Timeline object, associated with ISettingsAction objects. | Scrollbar |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Timeline() | Parameterized constructor: Editor object, Timeline X position, Timeline Y position. | Timeline |
+| Show() | Function that displays the Timeline object. | void |
+| AddAction() | Function for adding an IAction object to the Timeline object. Parameterized function: IAction object to be assigned to the Timeline object. | void |
+| AddComponentAction() | Assigns an IAction object originating from another object to the Timeline. Parameterized function: IAction object to be added. | void |
+| AddTimelineIndependentAction() | Function for adding an ISettingsAction object to the Timeline object. Parameterized function: ISettingsAction object. | void |
+
+***
+
+### Toggle Button
+A toggle button, which can stimulate bool type of variables.
+| Member | Description | Type |
+|--------|-------------|------|
+| Editor | Editor object. | Editor |
+| XPosition | Toggle Button's position on the X axis. | int |
+| YPosition | Toggle Button's position on the Y axis. | int |
+| Size | Toggle Button's size. | int |
+| BorderWidth | Toggle Button's border thickness. | int |
+| Text | Text associated with the Toggle Button object. Can be null. | string |
+| IsHover | Variable indicating the Toggle Button's hover state. | bool |
+| IsToggled | Variable indicating the Toggle Button's toggled state. | bool |
+| Color | Toggle Button's color. | Color |
+| BorderColor | Toggle Button's border color. | Color |
+| HoverColor | Toggle Button's hover color. | Color |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| ToggleButton() | Parameterized constructor: Editor object, Toggle Button X position, Toggle Button Y position, Toggle Button size, Toggle Button border thickness, Toggle Button text, variable indicating the Toggle Button's toggle state. | ToggleButton |
+| Update() | Toggle Button update function. | void |
+| Render() | Toggle Button display function. | void |
+
+***
+
+### Game
+The Game class represents the Game layer. It provides the means to immitate build files.
+There's mutual dependence between Game and Engine layers.
+| Member | Description | Type |
+|--------|-------------|------|
+| Engine | Engine object. | Engine |
+| GameEXIMManager | Object that handles export and import tasks related to Game objects. | GameEXIMManager |
+| GameBuildPath | File path of the built file assigned to the Game object. | string |
+| Scenes | List of Scene objects assigned to the Game object. | List<Scene> |
+| Variables | List of Variable objects assigned to the Game object. | List<Variable> |
+| ActiveScene | Game's active scene. | Scene |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Game() | Parameterized constructor: File path of the built project. | Game |
+| SetupGameSettings() | Function for loading settings assigned to the Game object. | void |
+| SetupGameWindow() | Function for setting up the display of the Game object. | void |
+| SetupVariables() | Function for setting up variables assigned to the Game object. | void |
+| SetupScenes() | Function for setting up Scene objects assigned to the Game object. | void |
+| Update() | Function containing the main loop of the Game object. | void |
