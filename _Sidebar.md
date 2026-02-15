@@ -8,6 +8,8 @@
 
 > > [Project overview and goals](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#project-overview)
 
+> > [Architecture](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#architecture)
+
 > > > [Action](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#action)
 
 > > > [Commands](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#commands)
