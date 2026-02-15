@@ -4,7 +4,7 @@
 
 > [Introduction](https://github.com/dddani0/Visual-Novel-Engine/wiki/Introduction)
 
-> [Developer documentation](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developerdocumentation)
+> [Developer documentation](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation)
 
 > > [Project overview and goals](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#project-overview)
 
