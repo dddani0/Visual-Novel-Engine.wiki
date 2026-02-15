@@ -12,6 +12,6 @@
 
 > > > [Action](https://github.com/dddani0/Visual-Novel-Engine/wiki)
 
-> [User documentation](https://github.com/dddani0/Visual-Novel-Engine/userdocumentation)
+> [User documentation](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation)
 
 > [closing thoughts](https://github.com/dddani0/Visual-Novel-Engine/thoughts)
