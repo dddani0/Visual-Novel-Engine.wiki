@@ -9,7 +9,7 @@ In the building process, the Editor builds an executable file for the Game layer
 
 The project is not perfect, during execution bugs can be expected.
 
-## Project overview
+## Architecture
 <img width="502" height="369" alt="kép" src="https://github.com/user-attachments/assets/c8a91d9b-4187-4efe-a3a7-48913345a564" />
 
 As the diagram suggest, each layer has it's own attributes and components. There are objects, which share layers. A primary example, is objects which inherit the IRenderableObject interface.
