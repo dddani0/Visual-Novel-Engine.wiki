@@ -6,11 +6,13 @@
 
 > [Developer documentation](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developerdocumentation)
 
-> > [Project overview and goals](https://github.com/dddani0/Visual-Novel-Engine/wiki)
+> > [Project overview and goals](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#project-overview)
 
-> > [Architecture](https://github.com/dddani0/Visual-Novel-Engine/wiki)
+> > > [Action](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#action)
 
-> > > [Action](https://github.com/dddani0/Visual-Novel-Engine/wiki)
+> > > [Commands](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#commands)
+
+> > > [Engine](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation#engine)
 
 > [User documentation](https://github.com/dddani0/Visual-Novel-Engine/wiki/Developer-Documentation)
 
