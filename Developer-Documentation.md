@@ -580,3 +580,223 @@ There's mutual dependence between Game and Engine layers.
 | SetupVariables() | Function for setting up variables assigned to the Game object. | void |
 | SetupScenes() | Function for setting up Scene objects assigned to the Game object. | void |
 | Update() | Function containing the main loop of the Game object. | void |
+
+***
+
+### Block
+Block provides a frame for Objects. A primer example is a Sprite.
+| Member | Description | Type |
+|--------|-------------|------|
+| ID | Unique identifier. | int |
+| XPosition | Block's position on the X axis. | int |
+| YPosition | Block's position on the Y axis. | int |
+| Component | IRenderableObject object associated with the Block object. | IRenderingObject |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Block() | Parameterized constructor: Block X position, Block Y position, object to render for the Block object, unique identifier of the Block object. | Block |
+| SetComponent() | Function for displaying an object for the Block object. Parameterized function: IRenderingObject object to render for the Block object. | void |
+| Render() | Function for displaying the Block. | void |
+| Enable() | Method indicating the Block's activation. | bool |
+
+***
+
+### Game type of Button
+A Button object executes IButtonAction type of actions.
+A Button can have several types: Default and Static. In the latter, the object can only execute ISettingsAction type of actions.
+Game type of Button is not the same as the Editor counterpart.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Button's position on the X axis. | int |
+| YPosition | Button's position on the Y axis. | int |
+| Width | Button's width. | int |
+| Height | Button's height. | int |
+| Text | Button's text. | string |
+| isHover | Binary value indicating the Button's hover state. | bool |
+| isPressed | Binary value indicating the Button's pressed state. | bool |
+| BorderWidth | Button's border thickness. | int |
+| TextColor | Color of the Button's text. | Color |
+| Color | Button's color. | Color |
+| HoverColor | Button's hover color. | Color |
+| BorderColor | Button's border color. | Color |
+| Action | IAction object assigned to the Button object. | IAction |
+| ParentBlock | Block object assigned to the Button object. | Block |
+| CharacterWidth | Character width defined for the Button object. | int |
+| CharacterHeight | Character height defined for the Button object. | int |
+| TextWidth | Length of the Button's text. | int |
+| Font | Typography assigned to the Button object. | Font |
+| Game | Game object. | Game |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Button() | Parameterized constructor: Game object, Block object to be assigned to the Button object, Button X position, Button Y position, Button width, Button height, Button text, Button color, Button border color, Button hover color, IAction object to be assigned to the Button object. | Button |
+| Button() | Parameterized constructor: Game object, parent menu, Button X position, Button Y position, Button width, Button height, Button object text, Button object color, Button border color, Button hover color, ISettingsAction object to be assigned to the Button object. | Button |
+| ButtonPress() | Function for executing the action assigned to the Button object. | void |
+| Render() | Function for displaying the Button object. | void |
+| Enabled() | Method indicating the Button object's enabled state. | bool |
+
+***
+
+### Dropbox
+Dropbox is a dropdown with a list of static Button objects.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Dropbox's position on the X axis. | int |
+| YPosition | Dropbox's position on the Y axis. | int |
+| Width | Dropbox's width. | int |
+| Height | Dropbox's height. | int |
+| Text | Dropbox's text. | string |
+| IsSelected | Variable indicating the Dropbox's selection state. | bool |
+| IsVisible | Variable indicating the Dropbox's visibility. | bool |
+| IsLocked | Variable indicating the Dropbox's locked state. | bool |
+| Options | List containing Button objects assigned to the Dropbox object. | List<Button> |
+| SelectedOption | The selected Button object of the Dropbox object. | Button |
+| Color | Dropbox's color. | Color |
+| BorderColor | Dropbox's border color. | Color |
+| HoverColor | Dropbox's hover color. | Color |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| DropBox() | Parameterized constructor: Block object to be assigned to the Dropbox, Dropbox X position, Dropbox Y position, Dropbox width, Dropbox height, option objects to be assigned to the Dropbox object, Dropbox color, Dropbox border color, Dropbox hover color. | DropBox |
+| Enabled() | Method indicating the Dropbox's availability. | bool |
+| AddOption() | Function responsible for adding an option object to the Dropbox object. Parameterized function: Button object to be added. | void |
+| AddOptions() | Parameterized function: Button objects to be added to the Dropbox object. | void |
+| UpdateDropBox() | Updates the Dropbox's interactivity. | void |
+| Render() | Displays the Dropbox component. | void |
+| GetDropBoxOption() | Method that creates a compatible Button object for the Dropbox object. Parameterized method: Game object, Block object to be assigned to the Dropbox object, typography associated with the Dropbox object, Dropbox X position, Dropbox Y position, Button border thickness, Button width, Button height, Button text, ISettingsAction action to be assigned to the Button object, Button text color, Button color, Button border color, color indicating the Button's hover state. | Button |
+
+***
+
+### Game type of Input Field
+The Input Field with a Button provides the means to execute actions with regards to string data.
+The Game type of Input Field is different from Editor type of Input Field.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Input Field's position on the X axis. | int |
+| YPosition | Input Field's position on the Y axis. | int |
+| ButtonYOffset | Y-axis offset of the Button associated with the Input Field object. | int |
+| Width | Input Field's width. | int |
+| Height | Input Field's height. | int |
+| Text | Text of the Button object associated with the Input Field object. | string |
+| Placeholder | Temporary text of the Input Field. | string |
+| IsVisible | Variable indicating the Input Field's visibility. | bool |
+| IsHover | Variable indicating the Input Field's hover state. | bool |
+| IsSelected | Variable indicating the Input Field's selection state. | bool |
+| IsLocked | Variable indicating the Input Field's locked state. | bool |
+| Button | Button associated with the Input Field object. | Button |
+| BorderWidth | Input Field's border width. | int |
+| Color | Input Field's color. | Color |
+| BorderColor | Input Field's border color. | Color |
+| HoverColor | Input Field's hover color. | Color |
+| SelectedColor | Color indicating the Input Field's selection state. | Color |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| InputField() | Parameterized constructor: Game object, Block object to be assigned to the Input Field object, Input Field X position, Input Field Y position, Y-axis offset value for the Button belonging to the Input Field object, Input Field width, Input Field height, Input Field text, Button text belonging to the Input Field object, Input Field color, Input Field border color, Input Field hover color, color indicating Input Field selection state, Button event assigned to the Input Field object. | InputField |
+| InputField() | Parameterized constructor: Game object, Block object to be assigned to the Input Field object, Input Field X position, Input Field Y position, Y-axis offset value for the Button belonging to the Input Field object, Input Field width, Input Field height, Input Field text, Button text belonging to the Input Field object, Input Field color, Input Field border color, color indicating Input Field hover state, color indicating Input Field selection state, ISettingsAction object intended for the Button object assigned to the Input Field. | InputField |
+| Enabled() | Method indicating the Input Field's visibility. | bool |
+| UpdateInputField() | Function for updating the Input Field. | void |
+| Render() | Displays the Input Field object. | void |
+
+***
+
+### Menu
+Menu contains a list of Blocks. It can be a static Menu, which only holds static blocks, and default menu.
+| Member | Description | Type |
+|--------|-------------|------|
+| ID | Menu identifier. | int |
+| XPosition | Menu's position on the X axis. | int |
+| YPosition | Menu's position on the Y axis. | int |
+| Width | Menu's width. | int |
+| Height | Menu's height. | int |
+| IsFullScreen | Variable indicating the Menu's fullscreen setting. | bool |
+| BlockList | List containing Block objects assigned to the Menu object. | List<Block> |
+| Color | Menu's color. | Color |
+| BorderColor | Menu's border color. | Color |
+| IsVisible | Variable indicating the Menu's visibility. | bool |
+| Game | Game object. | Game |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Menu() | Parameterized constructor: Game object, Menu identifier, Menu X position, Menu Y position, Menu width, Menu height, variable indicating Menu fullscreen state, List of Blocks to be assigned to the Menu object, Menu color, Menu border color. | Menu |
+| Render() | Function for displaying the Menu. | void |
+| Enabled() | Method indicating the Menu's visibility. | bool |
+
+***
+
+### Game type of Scene
+A Scene is a collection of objects and data, that the Game layer displays. It orders context and relations to objects.
+The Game layer can have multiple scenes, but only one can be active at a time.
+| Member | Description | Type |
+|--------|-------------|------|
+| ID | Scene identifier. | int |
+| Name | Scene name. | string |
+| Timeline | Timeline object belonging to the Scene object. | Timeline |
+| Background | Scene background setting. | BackgroundOption |
+| solidColor | Scene background color. | Color |
+| imageTexture | Texture object for the Scene's image background setting. | Texture2D |
+| gradientColor | Array object of color gradients for the Scene. | Color[] |
+| Game | Game object. | Game |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Scene() | Parameterized constructor: Scene name, Game object. | Scene |
+| AddActionsToTimeline() | Function for adding multiple actions to the Timeline object. | void |
+| AddActionToTimeline() | Function for adding a single action to the Timeline object. | void |
+
+***
+
+### Slider
+Slider class can adjust a set value. A custom value can be paired to the object, where the value is 1 divided by x.
+| Member | Description | Type |
+|--------|-------------|------|
+| Block | Block object assigned to the Slider object. | Block |
+| XPosition | Slider's position on the X axis. | int |
+| YPosition | Slider's position on the Y axis. | int |
+| Width | Slider's width. | int |
+| Height | Slider's height. | int |
+| BorderWidth | Slider's border thickness. | int |
+| SliderDragRadius | Radius of the Slider's handle/grip part. | int |
+| IsVisible | Variable indicating the Slider's visibility. | bool |
+| IsLocked | Variable indicating the Slider's locked state. | bool |
+| UnitValue | Slider's unit value. | float |
+| Value | Maximum value assigned to the Slider object. | float |
+| DragColor | Color of the Slider's handle/grip. | Color |
+| Color | Slider's color. | Color |
+| BorderColor | Slider's border color. | Color |
+| Action | IAction object assigned to the Slider object. | IAction |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Slider() | Parameterized constructor: Block object to be assigned to the Slider object, Slider X position, Slider Y position, Slider width, Slider height, Slider border thickness, Slider handle/grip radius, Slider handle/grip color, Slider color, Slider border color, IAction object assigned to the Slider. | Slider |
+| Enabled() | Method indicating the Slider's enabled state. | bool |
+| Update() | Function that updates the Slider object. | void |
+| Render() | Function that displays the Slider object. | void |
+| GetUnitValue() | Method that returns the Slider's unit value. | float |
+| GetSliderValue() | Method that returns the Slider's value. | float |
+
+***
+
+### Sprite
+Sprite class is a graphic object. Static type of Sprites require pairing to blocks.
+| Member | Description | Type |
+|--------|-------------|------|
+| Name | Sprite file name and extension. | string |
+| Path | Sprite file path. | string |
+| GameCompatiblePath | File path compatible with the Game layer. | string |
+| ImageTexture | Sprite's image texture object. | Texture2D |
+| Color | Sprite's color. | Color |
+| Enabled | Variable indicating the Sprite's enabled state. | bool |
+| X | Sprite's position on the X axis. | int |
+| Y | Sprite's position on the Y axis. | int |
+| Block | Block object assigned to the Sprite object. | Block |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Sprite() | Parameterized constructor: File path of the Sprite's graphic. | Sprite |
+| Sprite() | Parameterized constructor: File path of the Sprite's graphic, Block object, Sprite position on the X axis, Sprite position on the Y axis. | Sprite |
+| ChangeTint() | Function for setting the Sprite's tint color. Parameterized function: Color object. | void |
+| ChangeTexture() | Function for changing the Sprite's texture object. Parameterized function: Texture object. | void |
+| AlignItems() | Function for uniformly positioning Sprite objects. Parameterized function: number of enabled Sprite objects, Sprite object index number. | void |
+| Render() | Displays the Sprite object. | void |
+| IRenderingObjectEnabled() | Method indicating the Sprite's enabled state. | bool |
