@@ -800,3 +800,150 @@ Sprite class is a graphic object. Static type of Sprites require pairing to bloc
 | AlignItems() | Function for uniformly positioning Sprite objects. Parameterized function: number of enabled Sprite objects, Sprite object index number. | void |
 | Render() | Displays the Sprite object. | void |
 | IRenderingObjectEnabled() | Method indicating the Sprite's enabled state. | bool |
+
+***
+
+### Text Box
+Text Box renders an array of string data in sequence. Text Box cannot be paired to a Block object. Can be called via "CreateTExtBoxAction" action.
+Text Box allows customization of text like with the Word wrap attribute.
+| Member | Description | Type |
+|--------|-------------|------|
+| TextBoxPositionType | Position type that can be set for the Text Box object. | PositionType |
+| HorizontalTextMargin | Horizontal margin size of the Text Box text. | int |
+| VerticalTextMargin | Vertical margin size of the Text Box text. | int |
+| SecondTimer | Timer that dampens the Text Box text display. | Timer |
+| BlinkingCursorTimer | Timer object for the blinking cursor. | Timer |
+| Content | Text array assigned to the Text Box object. | List<String> |
+| CurrentLoadedData | Currently loaded and formatted text in the Text Box object. | string |
+| Output | Text output of the Text Box object. | string |
+| SanatizedOutput | Filtered output of the Text Box object's text. | string |
+| SanatizedHeader | Filtered header of the Text Box object. | string |
+| Title | Text Box header. Does not display a border if the variable is empty. | string |
+| CPSTextSpeed | Characters displayed per second by the Text Box. | double |
+| MaximumCharacterCount | Allowed number of characters per line in the Text Box object. | int |
+| MaximumRowCount | Number of lines allowed simultaneously in the Text Box object. | int |
+| CharacterWidth | Width of a single character in the Text Box object's typography. | int |
+| CharacterHeight | Height of a single character in the Text Box object's typography. | int |
+| TextIndex | Index number of the currently loaded text in the Text Box object. | int |
+| TextCount | Number of characters in the currently loaded text of the Text Box object. | int |
+| TextCollectionIndex | Index number of the text array assigned to the Text Box object. | int |
+| TextCollectionCount | Number of items in the text array assigned to the Text Box object. | int |
+| WordWrap | Variable indicating whether word wrapping is enabled in the Text Box object. | bool |
+| TextBatchDone | Variable indicating completion of writing the currently loaded text in the Text Box. | bool |
+| IsBlinking | Variable indicating the state of the blinking cursor. | bool |
+| XPosition | Text Box's position on the X axis. | int |
+| YPosition | Text Box's position on the Y axis. | int |
+| XScale | Scale ratio of the Text Box on the X axis. | int |
+| YScale | Scale ratio of the Text Box on the Y axis. | int |
+| Box | Size of the Text Box. | Rectangle |
+| CurrentFont | Font of the Text Box. | Font |
+| Color | Text Box's color. | Color |
+| BorderColor | Text Box's border color. | Color |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| IncrementTextDataIndex() | Method that increments the index associated with the Text Box's text array. | int |
+| IncrementIndex() | Method that increments the index associated with the Text Box's text array. | int |
+| ToggleBlinking() | Method that toggles the blinking state variable on and off. | bool |
+| FitLoadedStringToTextBox() | Method that formats the active text for the Text Box object. | string |
+| ReferenceVariables() | Method that helps reference variables within the text context. | string |
+| WrapLine() | Method that performs word wrapping if enabled. | string |
+| ResetTextBox() | Function that resets the (display) process of the Text Box object. | void |
+| ToggleNextTextBoxBatch() | Function for loading the next element of the Text Box object's text array. | void |
+| ToggleEnability() | Function for toggling the availability state variable of the Text Box object. | void |
+| IsFinished() | Method that indicates the completion status of the Text Box object's process. | bool |
+| CreateNewTextBox() | Parameterized method: Game object, characters per second, active font, Text Box color, Text Box border, Text Box position, Text Box horizontal margin, Text Box vertical margin, variable indicating Text Box word wrap, Text Box header, Text Box text array. | TextBox |
+| Render() | Function for displaying the Text Box. | void |
+
+***
+
+### Game type of Text Field
+Input Field allows for displaying text without any limit to the number of rows.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Text Field's position on the X axis. | int |
+| YPosition | Text Field's position on the Y axis. | int |
+| Width | Text Field's width. | int |
+| Height | Text Field's height. | int |
+| BorderWidth | Text Field's border thickness. | int |
+| HorizontalTextMargin | Text Field's horizontal margin. | int |
+| VerticalTextMargin | Text Field's vertical margin. | int |
+| CharacterWidth | Character width of the Text Field's font. | int |
+| CharacterHeight | Character height of the Text Field's font. | int |
+| Text | Text Field's text. Can be null. | string |
+| IsVisible | Variable indicating the Text Field's visibility. | bool |
+| WordWrap | Binary variable for Text Field word wrap. | bool |
+| Font | Text Field's font type. | Font |
+| Color | Text Field's color. | Color |
+| BorderColor | Text Field's border color. | Color |
+| MaximumCharacterCount | Maximum allowed number of characters per line in the Text Field. | int |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| TextField() | Parameterized constructor: Block object to be assigned to the Text Field object, Text Field height, Text Field width, Text Field text, Text Field color, Text Field font color. | TextField |
+| FormatText() | Function that formats the Text Field object. Parameterized function: Text intended for the Text Field display. | void |
+| Render() | Displays the Text Field. | void |
+| Enabled() | Method indicating the Text Field's visibility. | bool |
+| SanatizedText() | Method for filtering the Text Field's output text. | string |
+
+***
+
+### Timer
+Countdown timer.
+| Member | Description | Type |
+|--------|-------------|------|
+| Seconds | Specified seconds of the Timer. | float |
+| CurrentTimerValue | Remaining seconds of the Timer object. | float |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Timer() | Parameterized constructor: Seconds to be assigned to the Timer object. | Timer |
+| OnCooldown() | Method that indicates whether the Timer has expired. | bool |
+| DecreaseTimer() | Function for decreasing the Timer. | void |
+| Reset() | Function for restarting the Timer. | void |
+
+***
+
+### Toggle
+A toggle stimulates a boolean variable.
+| Member | Description | Type |
+|--------|-------------|------|
+| XPosition | Toggle's position on the X axis. | int |
+| YPosition | Toggle's position on the Y axis. | int |
+| BorderWidth | Toggle's border thickness. | int |
+| BoxSize | Toggle's size. | int |
+| TextXOffset | X-axis offset of the Toggle's text. | int |
+| Text | Text associated with the Toggle object. | string |
+| IsVisible | Variable indicating the Toggle's visibility. | bool |
+| IsToggled | Variable indicating the Toggle's toggled state. | bool |
+| IsLocked | Variable indicating the Toggle's locked state. | bool |
+| Font | Toggle's font type. | Font |
+| Color | Toggle's color. | Color |
+| BorderColor | Toggle's border color. | Color |
+| ToggledColor | Toggle's toggled color. | Color |
+| SettingsAction | ISettingsAction object associated with the Toggle object. | IAction |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Toggle() | Parameterized constructor: Block object associated with the Toggle object, Toggle X position, Toggle Y position, Toggle size, text assigned to the Toggle object, X-axis offset of the Toggle object's text, variable indicating the Toggle's locked state, Toggle color, Toggle border color, Toggle toggled color, ISettingsAction object to be assigned to the Toggle object. | Toggle |
+| Update() | Function that updates the Toggle. | void |
+| Render() | Function for displaying the Toggle. | void |
+| Enabled() | Function indicating the Toggle's visibility. | void |
+
+***
+
+### Variable
+Variable saves values, which can be modified.
+| Member | Description | Type |
+|--------|-------------|------|
+| Name | Variable's name. | string |
+| Value | Variable's value. | string |
+| Type | Variable's type. | VariableType |
+
+| Method | Description | Type |
+|--------|-------------|------|
+| Variable() | Parameterized constructor: Variable name, Variable value, Variable type. | Variable |
+| SetValue() | Function that sets the Variable's value. Parameterized function: string value to be set. | void |
+| SetValue() | Function that sets the Variable's value. Parameterized function: int value to be set. | void |
+| SetValue() | Function that sets the Variable's value. Parameterized function: float value to be set. | void |
+| SetValue() | Function that sets the Variable's value. Parameterized function: bool value to be set. | void |
