@@ -947,3 +947,82 @@ Variable saves values, which can be modified.
 | SetValue() | Function that sets the Variable's value. Parameterized function: int value to be set. | void |
 | SetValue() | Function that sets the Variable's value. Parameterized function: float value to be set. | void |
 | SetValue() | Function that sets the Variable's value. Parameterized function: bool value to be set. | void |
+
+## Installation
+Prerequisits include atleast Windows 10 operating system, or more recent, and the .NET Framework version 8.0.
+
+I highly recommend using Visual Studio Code for when working with the project, but obviously not required.
+
+To get started with the project, open a terminal and clone the Git repository.
+```
+git clone https://github.com/dddani0/Visual-Novel-Engine.git
+```
+
+You can also just download the project file from the website.
+
+## Contribution
+The project is open source and anyone can contribute. I recommend forking the project before contribution.
+
+For starting, I recommend the "Issue" tab, where every entry is attributed to the project.
+
+## Testing
+The project has unit testing with MSTest and .NET framework. Tests can be found in the Engine.Tests folder.
+
+To test, just run the following command on the terminal.
+```
+dotnet test Visual-Novel-Engine.csproj
+```
+You can also execute tests in the IDE.
+
+## Code structure
+With clean and redeable code in mind, I used namespaces for each layer and their corresponding classes.
+
+<img width="552" height="221" alt="kép" src="https://github.com/user-attachments/assets/f4907699-ed1b-41c3-a4d1-ac09a5b80b28" />
+
+The namespace root is VisualNovelEngine.
+
+<img width="315" height="202" alt="kép" src="https://github.com/user-attachments/assets/60895d45-55d6-4740-8fd3-0a2bb1f8c0e3" />
+
+## Naming conventions
+CamelCase is present in naming conventions. The code uses built-in documention within C#.
+For interfaces, their file name implies their purpose: "IAction.cs"
+
+## Engine state machine
+The codebase uses a Finite state machine for it's states.
+The staring state is the Default state, and the terminating state is the Exit state.
+
+<img width="552" height="409" alt="kép" src="https://github.com/user-attachments/assets/e4c0fd35-a448-43fc-adde-c598b693548b" />
+
+## Future development
+There's always room for improvement which is also the case with the project. Here are some ideas for upgrading the software.
+
+***
+
+### Game saving system
+The Editor layer has a saving and exporting functionality, however there is no such thing available for the Game layer. 
+The concept is that the current Game instance and it's attributes (such as active scene, timeline etc) would be saved in a file. It could be JSON, XML or any other type.
+Without this feature, it's hard to create games with longevity in mind. It's in the nature of visual novel games to have a simple and fast saving system.
+
+***
+
+### Frontend
+All the visual aspects of the software was done in RayLib. So components and Buttons are programmed. In retrospective, I think I could've brought in another framework for the frontend part.
+Optimal counterpart could be the Blazor framework.
+To implement a frontend one has to create a layer for it.
+
+***
+
+### Group system
+The Group system already exists as the Group class, but is not available. The reason is optimization problems, that occur with it.
+How would the objects move within it without stuttering? How would the user add and remove objects easily?
+
+<img width="336" height="174" alt="kép" src="https://github.com/user-attachments/assets/8d0d4bbd-cdb7-4f47-9544-36d28873eafe" />
+
+***
+
+### Logging system
+From a developer and user standpoint, logging system would help immensly.
+It accelerates the debugging process. User activity could be traced back.
+Proactive debugging can save huge amounts of time.
+
+### Sound system
