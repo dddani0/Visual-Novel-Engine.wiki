@@ -1,4 +1,4 @@
-## introduction
+## Introduction
 Visual Novel Engine is a simple Game engine with a graphical user interface. The Editor layer is responsible for housing all the game development capabilities. On the other hand, the Game layer is responsible for running the exported projects.
 The Game layer can only understand build files.
 
