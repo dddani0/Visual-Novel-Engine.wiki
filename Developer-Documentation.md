@@ -1025,4 +1025,23 @@ From a developer and user standpoint, logging system would help immensly.
 It accelerates the debugging process. User activity could be traced back.
 Proactive debugging can save huge amounts of time.
 
+***
+
 ### Sound system
+A sound system is important for feedback and user experience purposes.
+Improves immersion and can be used to give the user cues, like a danger happening ingame.
+
+***
+
+### Data encryption system
+All the saved and exported files are not encrypted. Even though the software doesn't process any sensitive information, it can be important to keep the files safe from curious eyes.
+In my opinion a simple XOR encryption would be a good encryption for this purpose.
+
+***
+
+### Data processing system
+One of the main limitations of the engine comes from the Block and IRenderingObject object relations.
+When creating IRenderingObjects, the engine also creates a corresponding Block object. There's no need for anything outside of that, because the context is clear.
+When saving the project, the block always goes first. The problem is their relation are not symmetric. If we switch their order, the engine failes to save the project file.
+
+***
