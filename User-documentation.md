@@ -48,5 +48,50 @@ To reduce errors, please consider the following guide lines:
 7. When changing resolution from the default 800 x 800, it can lead to obstruction and bugs.
 
 The editor provides the following tools:
-1. SceneBar: The list of scenes, with creating and deleting buttons.
-2. Toolbar: 
+1. Scenebar: The list of scenes, with creating and deleting buttons.
+2. Toolbar: The list of tools for creating components, like a Button component. Also contains the means to save and build projects, configure the engine and project and lastly to manage variables.
+3. Editor space: The created components, are shown in a 2D space, where they can be managed. Move them with the cursor or delete them easily. Every scene has it's own editor space.
+4. Timeline: Contains ordered list of actions. In the upper row, IAction and IButtonAction actions are in the same rows. Below that are the ISettingsAction type of actions.
+To create actions, use the Action button on the top left side.
+
+<img width="488" height="508" alt="kép" src="https://github.com/user-attachments/assets/7ed31821-c5eb-4a22-8c80-b953eadaed39" />
+
+The Editor can be manually customized with the EditorConfig.Json file.
+
+| Name | Value | Description |
+|------|-------|-------------|
+| ComponentWidth | 100 | Width of the component. |
+| ComponentHeight | 50 | Height of the component. |
+| ComponentBorderWidth | 1 | Border thickness of the component. |
+| ButtonWidth | 100 | Width of the button. |
+| ButtonHeight | 50 | Height of the button. |
+| ButtonBorderWidth | 2 | Border thickness of the button. |
+| SmallButtonWidth | 20 | Width of the small button. |
+| SmallButtonHeight | 20 | Height of the small button. |
+| SmallButtonBorderWidth | 2 | Border thickness of the small button. |
+| SideButtonWidth | 100 | Width of the side button. |
+| SideButtonHeight | 25 | Height of the side button. |
+| SideButtonBorderWidth | 2 | Border thickness of the side button. |
+| ComponentEnabledCharacterCount | 6 | Maximum number of characters allowed in the component. |
+| InspectorWindowWidth | 500 | Width of the Inspector window. |
+| InspectorWindowHeight | 700 | Height of the Inspector window. |
+| InspectorWindowBorderWidth | 1 | Border thickness of the Inspector window. |
+| MiniWindowWidth | 500 | Width of the mini window. |
+| MiniWindowHeight | 300 | Height of the mini window. |
+| MiniWindowBorderWidth | 1 | Border thickness of the mini window. |
+| BaseColor | [239, 150, 81, 255] | Base color. |
+| BorderColor | [63, 125, 88, 255] | Border color. |
+| TextColor | [239, 239, 239, 255] | Text color. |
+| HoverColor | [236, 82, 40, 255] | Mouse hover color. |
+| EditorColor | [63, 125, 88, 255] | Editor background color. |
+| InspectorButtonBaseColor | [239, 239, 239, 255] | Base color of Inspector buttons. |
+| InspectorButtonBorderColor | [63, 125, 88, 255] | Border color of Inspector buttons. |
+| InspectorButtonHoverColor | [236, 82, 40, 255] | Hover color of Inspector buttons. |
+| CloseButtonBaseColor | [236, 82, 40, 255] | Base color of the close button. |
+| CloseButtonBorderColor | [63, 125, 88, 255] | Border color of the close button. |
+| CloseButtonHoverColor | [63, 125, 88, 255] | Hover color of the close button. |
+
+***
+
+## Safety and Data Privacy
+It's important to note that the software doesn't collect and store any user data. When considering using it, it's not recommended to use any sensitive information, since it could be easily accessed.
