@@ -1,15 +1,28 @@
-An open source game engine, for my Computer Science diploma.
+# Welcome the Visual-Novel-Engine wikipage! 
+An open-source game engine developed as my Computer Science BSc thesis project.
 
-📘 The idea:
-* The motivation came from my love and dedication to video games. Since my childhood, the world of video games really captured my attention. 
-First it was polish shovelware games, then later in my teenage life, I discovered other genre of games, such as Visual Novels.
-* To summarize my studies and my knowledge, I chose the hardest project to make in less then a year: A whole video game engine.
-* In the end, I think I completed a pretty whole project, with a few loose ends.
+# 🎯 Concept & Motivation
 
-📚 Read the Thesis:
-You can also read my thesis in the original language
-* [HU] Szakdolgozat
+My passion for video games has been a defining influence since childhood. What began with early exposure to simpler games evolved into a deep appreciation for narrative-driven genres, particularly Visual Novels. This project represents the culmination of my academic studies and technical interests.
 
-🛠️ Repository:
+For my thesis, I challenged myself to undertake the most complex project I could complete within a year: building a fully functional video game engine from scratch. The result is a working engine that successfully implements core functionality, with clearly defined areas for future enhancement.
+✨ Key Features
+* **Visual Scripting** – Timeline-based event system for intuitive game logic
+* **Dual-layer Architecture** – Separate Editor and Game layers for streamlined development
+* **Component-based Editing** – Drag-and-drop interface for assembling scenes
+* **Inspector Window** – Real-time property editing
+* **Scene Management** – Handle multiple scenes seamlessly
+* **Variable System** – Simple management of game state variables
 
-The Game Engine is open source. Hurray!
+# 🏗️ Architecture
+
+The engine is built on three interconnected layers:
+* **Editor Layer** – The development interface for creating games
+* **Game Layer** – The runtime environment for playing projects
+* **Engine Layer** – Mediates data flow and manages communication between Editor and Game layers
+
+# 🚀 Get Started
+Visit the [Repository](https://github.com/dddani0/Visual-Novel-Engine) to clone, explore, and contribute.
+📚 Documentation
+
+Read my complete thesis (in Hungarian): [HU link here] 
